@@ -6,7 +6,7 @@ FieldScout is a remote-operated rover that I'm using to test the safety features
 
 > **Status:** Phase 1 complete and working · Phase 2 (AI person detection) in progress
 
-![App Screenshot](images/IMG_0261.HEIC)
+![Project Image](images/IMG_0261.HEIC)
 
 <img src="images/IMG_0261.jpg" alt="Project Screenshot" width="500">
 ---
