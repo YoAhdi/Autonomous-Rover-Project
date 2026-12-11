@@ -8,6 +8,7 @@ FieldScout is a remote-operated rover that I'm using to test the safety features
 
 ![App Screenshot](images/IMG_0261.HEIC)
 
+<img src="images/IMG_0261.HEIC" alt="Project Screenshot" width="500">
 ---
 
 ## Why
